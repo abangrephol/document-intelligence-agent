@@ -1,0 +1,7 @@
+streamlit
+langgraph
+langchain-ollama
+langchain-groq
+pymupdf
+chromadb
+sentence-transformers
